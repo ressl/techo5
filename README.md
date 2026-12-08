@@ -787,3 +787,11 @@ Android and any app on the screen keep running, silently.
 MIT. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 TECHO5 isn't affiliated with Amazon. Echo and Alexa are trademarks of Amazon.com, Inc.
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
